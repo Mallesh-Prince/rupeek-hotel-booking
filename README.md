@@ -1,4 +1,4 @@
-# Rupeek Hotel Booking — SDE-3 Machine Coding
+# Rupeek Hotel Booking — SDE-3 Case Study
 
 A runnable Java 17 / Spring Boot REST service implementing owner/property onboarding, date-based discovery, room inventory, booking lifecycle, pluggable payment processors, cancellation/refund policy and refund gateway, pricing strategy, and tests.
 
